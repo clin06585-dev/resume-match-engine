@@ -10,6 +10,7 @@ def main(resume, jd):
             "experience_score": 0.0,
             "education_score": 0.0,
             "total_score": 0.0,
+            "match_level": "",
             "success": False,
             "error_message": message
         }
@@ -298,6 +299,13 @@ def main(resume, jd):
     education_score = min(max(education_score, 0), 20)
     total_score = skill_score + experience_score + education_score
 
+    if total_score >= 80:
+        match_level = "High"
+    elif total_score >= 60:
+        match_level = "Medium"
+    else:
+        match_level = "Low"
+
     return {
         "matched_skills": matched_skills,
         "missing_skills": missing_skills,
@@ -305,6 +313,7 @@ def main(resume, jd):
         "experience_score": round(experience_score, 2),
         "education_score": float(education_score),
         "total_score": round(total_score, 2),
+        "match_level": match_level,
         "success": True,
         "error_message": ""
     }
