@@ -4,6 +4,10 @@
 
 Resume Match Engine 是一个使用 Python 实现的简历与岗位描述（JD）匹配评分模块。项目接收结构化的简历和岗位数据，从技能、工作经验与学历三个维度计算匹配分数，并返回匹配技能、缺失技能、总分、匹配等级以及异常信息。
 
+## 项目状态
+
+Resume Match Engine v1 已完成并发布。
+
 ## 在线体验
 
 [点击体验 Resume Match Engine](https://udify.app/workflow/yRLLUhLx9cI1lmlT)
